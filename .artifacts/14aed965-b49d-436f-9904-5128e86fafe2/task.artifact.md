@@ -1,0 +1,6 @@
+- [x] Update `index.html` to add "View Document" buttons for certificates
+- [x] Update `style.css` to style the `.btn-cert-view` buttons
+- [x] Verify PDF links open correctly in new tabs
+- [x] Finalize walkthrough for certificate integration
+- [x] Implement AI Male Voice and fix "Play Reel" button in `script.js`
+- [x] Verify male voice narration and button functionality
